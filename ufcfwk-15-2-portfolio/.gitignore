@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.elf
+*.iso
+logQ.txt
+worksheet1/task1
+worksheet1/task1_2
+worksheet1/task2_welcome
+worksheet1/task2_sum100
+worksheet1/task2_range
